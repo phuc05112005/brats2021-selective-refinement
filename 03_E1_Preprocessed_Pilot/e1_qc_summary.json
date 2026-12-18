@@ -1,0 +1,21 @@
+{
+  "stage": "E1_Preprocessing_Pipeline",
+  "created_utc": "2026-12-17T14:03:52.740197+00:00",
+  "tar_path": "/kaggle/input/datasets/dschettler8845/brats-2021-task1/BraTS2021_Training_Data.tar",
+  "e0_index_path": "/kaggle/input/datasets/phuc052005/brats2021-research-manifests/brats2021_tar_index.csv",
+  "selected_cases": 20,
+  "successful_cases": 20,
+  "failed_cases": 0,
+  "output_size_gb": 0.2552,
+  "crop_margin_voxels": 8,
+  "orientation": "NiBabel closest canonical",
+  "resampling": "not performed; geometry mismatch stops processing",
+  "normalization": "per-modality foreground Z-score",
+  "label_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "4": 3
+  },
+  "manifest": "/kaggle/working/brats_e1_preprocessed/e1_manifest.csv"
+}
