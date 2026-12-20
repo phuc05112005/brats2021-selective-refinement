@@ -1,0 +1,1 @@
+﻿id,model,status,source(own_run|external_pipeline|literature_reported),n_patients,mdice_mean,mdice_sd,dice_ET_mean,dice_TC_mean,dice_WT_mean,hd95_ET_mean,hd95_TC_mean,hd95_WT_mean,nsd1_ET_mean,nsd1_TC_mean,nsd1_WT_mean,params_M,flops_G_per_patch,peak_vram_gb,sec_per_case,reason_if_NOT_RUN

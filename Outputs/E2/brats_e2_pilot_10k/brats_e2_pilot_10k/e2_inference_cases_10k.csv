@@ -1,0 +1,3 @@
+case_id,infer_s,mdice,dice_ET,dice_TC,dice_WT,restored_shape_ok,labels_native,gt_restored_equals_original_seg_from_TAR
+BraTS2021_00002,0.96,0.6930051937941256,0.6739400486092357,0.7983061266306947,0.6067694061424469,True,"[0, 1, 2, 4]",True
+BraTS2021_00008,0.96,0.7782664654401502,0.7168,0.748829953198128,0.8691694431223227,True,"[0, 2, 4]",True

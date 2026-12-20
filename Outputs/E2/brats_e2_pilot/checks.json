@@ -1,0 +1,139 @@
+{
+  "notebook": "BRATS_E2_Training_Pilot",
+  "verdict": "PASS",
+  "rows": [
+    {
+      "Check name": "python/torch import",
+      "Expected": "ok",
+      "Actual": "py 3.13.16 torch 2.11.0+cu130",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "GPU available",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "\u0111\u1ee7 ca Train/Val \u0111\u00e3 ti\u1ec1n x\u1eed l\u00fd",
+      "Expected": "\u226532 train, \u22654 val",
+      "Actual": "1000 train, 125 val",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "E2 ch\u1ec9 d\u00f9ng ca Train \u0111\u1ec3 hu\u1ea5n luy\u1ec7n",
+      "Expected": "100% train",
+      "Actual": "assert passed",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "tensor patch (4,96,96,96) float32 / seg (96,96,96) long",
+      "Expected": "\u0111\u00fang",
+      "Actual": "(4, 96, 96, 96) torch.float32",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "gi\u00e1 tr\u1ecb \u1ea3nh h\u1eefu h\u1ea1n",
+      "Expected": "finite",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "DataLoader ch\u1ea1y, ~50% patch t\u00e2m-u",
+      "Expected": "0.3\u20130.7 (40 m\u1eabu)",
+      "Actual": "0.53",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "forward: logits (1,4,96,96,96)",
+      "Expected": "\u0111\u00fang",
+      "Actual": "(1, 4, 96, 96, 96)",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "loss h\u1eefu h\u1ea1n, gradient h\u1eefu h\u1ea1n",
+      "Expected": "finite",
+      "Actual": "2.539; 4.16e+00",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "\u0111o \u0111\u01b0\u1ee3c VRAM + step time cho \u22651 patch size",
+      "Expected": "status ok",
+      "Actual": "['ok', 'ok', 'ok']",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "overfit: loss gi\u1ea3m \u226550%",
+      "Expected": "\u22640.5x",
+      "Actual": "2.054->0.586",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "overfit: Dice TB ET/TC/WT \u2265 0.6 tr\u00ean patch hu\u1ea5n luy\u1ec7n",
+      "Expected": "\u22650.6",
+      "Actual": "0.83",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "training ho\u00e0n th\u00e0nh \u0111\u1ee7 s\u1ed1 optimizer step",
+      "Expected": "1500",
+      "Actual": "1500",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "loss h\u1eefu h\u1ea1n su\u1ed1t qu\u00e1 tr\u00ecnh",
+      "Expected": "finite",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "checkpoint \u0111\u00e3 l\u01b0u v\u00e0 n\u1ea1p l\u1ea1i \u0111\u01b0\u1ee3c",
+      "Expected": "ok",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "sliding-window inference ch\u1ea1y tr\u00ean volume \u0111\u1ea7y \u0111\u1ee7",
+      "Expected": "ok",
+      "Actual": "2 ca",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "kh\u00f4i ph\u1ee5c v\u1ec1 shape g\u1ed1c + nh\u00e3n \u2282 {0,1,2,4}",
+      "Expected": "\u0111\u00fang",
+      "Actual": "[True, True]",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "GT kh\u00f4i ph\u1ee5c == SEG g\u1ed1c t\u1eeb TAR",
+      "Expected": "c\u1ea7n Add Input TAR",
+      "Actual": "b\u1ecf qua",
+      "PASS/FAIL": "FAIL",
+      "critical": false
+    },
+    {
+      "Check name": "\u0111o \u0111\u01b0\u1ee3c th\u1eddi gian step + th\u1eddi gian inference/ca",
+      "Expected": "c\u00f3 s\u1ed1 \u0111o",
+      "Actual": "step=0.18258376199999304, infer=1.0",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    }
+  ]
+}

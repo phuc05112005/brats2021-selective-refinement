@@ -1,0 +1,139 @@
+{
+  "notebook": "BRATS_E0_Recovery_and_Validation",
+  "verdict": "PASS",
+  "rows": [
+    {
+      "Check name": "python/torch import",
+      "Expected": "ok",
+      "Actual": "py 3.13.18 torch 2.11.0+cpu",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "GPU available (optional here)",
+      "Expected": "any",
+      "Actual": "False",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "split.csv kh\u1edbp SHA256 \u0111\u00e3 kh\u00f3a",
+      "Expected": "7c90939dc1495685ed8d84dc35f6cbfb75205fabcce8465750b28dfc98d9b75e",
+      "Actual": "7c90939dc1495685ed8d84dc35f6cbfb75205fabcce8465750b28dfc98d9b75e",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "1.251 ca duy nh\u1ea5t, 1000/125/126",
+      "Expected": "1251; 1000/125/126",
+      "Actual": "1251; {'train': 1000, 'test': 126, 'val': 125}",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "kh\u00f4ng tr\u00f9ng b\u1ec7nh nh\u00e2n gi\u1eefa c\u00e1c t\u1eadp",
+      "Expected": "0 overlap",
+      "Actual": "0",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "ET r\u1ed7ng to\u00e0n b\u1ed9 dataset",
+      "Expected": "33",
+      "Actual": "33",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "ng\u01b0\u1ee1ng Q1 c\u1ee7a Train \u0111\u00e3 l\u01b0u",
+      "Expected": "file t\u1ed3n t\u1ea1i",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "tc_q1 c\u00f3 gi\u00e1 tr\u1ecb (c\u1ea7n data_manifest.csv)",
+      "Expected": "not None",
+      "Actual": "12245.5",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "TAR index: 1251 b\u1ec7nh nh\u00e2n x 5 th\u00e0nh ph\u1ea7n",
+      "Expected": "6255 file, 1251 complete",
+      "Actual": "6255 file, 1251 complete",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "ID trong index = ID trong split",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "kh\u00f4ng c\u00f3 \u1ea3nh tr\u00f9ng n\u1ed9i dung (trong ph\u1ea1m vi \u0111\u00e3 b\u0103m)",
+      "Expected": "0",
+      "Actual": "0",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "\u00e1nh x\u1ea1 nh\u00e3n 0/1/2/4 <-> 0/1/2/3 hai chi\u1ec1u",
+      "Expected": "\u0111\u00fang",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "ET \u2282 TC \u2282 WT",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "metric: d\u1ef1 \u0111o\u00e1n = GT -> Dice 1, HD95 0",
+      "Expected": "1.0; 0",
+      "Actual": "1.0; 0.0",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "metric: d\u1ecbch 3 voxel -> HD95 \u2248 3 mm",
+      "Expected": "2-4",
+      "Actual": "3.0",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "quy \u01b0\u1edbc ET r\u1ed7ng (m\u1ed9t b\u00ean r\u1ed7ng): Dice 0, HD95 b\u1ecb ph\u1ea1t",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "output split.csv",
+      "Expected": "t\u1ed3n t\u1ea1i",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "output split_sha256.txt",
+      "Expected": "t\u1ed3n t\u1ea1i",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "output train_volume_thresholds.json",
+      "Expected": "t\u1ed3n t\u1ea1i",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "pilot_stage": "official_10k (kh\u00e1c pilot 1.500 b\u01b0\u1edbc c\u0169)",
+  "model": "3D U-Net (own PyTorch)",
+  "params_M": 7.171412,
+  "pilot": {
+    "optimizer_steps": 10000,
+    "micro_batches": 10000,
+    "grad_accum": 1,
+    "runtime_s": 2033.1296334266663,
+    "step_time_median_s": 0.1491689682006836,
+    "step_time_p90_s": 0.2770239591598511,
+    "peak_vram_gb": 0.6177735328674316,
+    "best_val": 0.8360736961753844,
+    "amp": true
+  },
+  "runtime_breakdown_s": {
+    "train_plus_val_total_s": 2033.1296334266663,
+    "val_total_s": 396.707,
+    "train_only_est_s": 1636.4226334266664,
+    "val_round_median_s": 38.81,
+    "infer_per_case_median_s": 0.96
+  },
+  "evaluate_ids_columns": [
+    "dice_ET",
+    "empty_gt_ET",
+    "empty_pred_ET",
+    "penalized_ET",
+    "hd95_ET",
+    "assd_ET",
+    "nsd1_ET",
+    "nsd2_ET",
+    "lesion_sens_ET",
+    "lesion_prec_ET",
+    "n_gt_lesions_ET",
+    "n_pred_lesions_ET",
+    "fp_ml_ET",
+    "fn_ml_ET",
+    "pred_ml_ET",
+    "gt_ml_ET",
+    "vol_err_ml_ET",
+    "has_fp_ET",
+    "dice_TC",
+    "empty_gt_TC",
+    "empty_pred_TC",
+    "penalized_TC",
+    "hd95_TC",
+    "assd_TC",
+    "nsd1_TC",
+    "nsd2_TC",
+    "lesion_sens_TC",
+    "lesion_prec_TC",
+    "n_gt_lesions_TC",
+    "n_pred_lesions_TC",
+    "fp_ml_TC",
+    "fn_ml_TC",
+    "pred_ml_TC",
+    "gt_ml_TC",
+    "vol_err_ml_TC",
+    "has_fp_TC",
+    "dice_WT",
+    "empty_gt_WT",
+    "empty_pred_WT",
+    "penalized_WT",
+    "hd95_WT",
+    "assd_WT",
+    "nsd1_WT",
+    "nsd2_WT",
+    "lesion_sens_WT",
+    "lesion_prec_WT",
+    "n_gt_lesions_WT",
+    "n_pred_lesions_WT",
+    "fp_ml_WT",
+    "fn_ml_WT",
+    "pred_ml_WT",
+    "gt_ml_WT",
+    "vol_err_ml_WT",
+    "has_fp_WT",
+    "mdice",
+    "mhd95",
+    "case_id",
+    "infer_s"
+  ],
+  "checkpoint_keys": {
+    "e2_unet3d_pilot10k_best.pth": [
+      "model",
+      "step",
+      "val"
+    ],
+    "e2_unet3d_pilot10k_last.pth": [
+      "best",
+      "model",
+      "opt",
+      "step"
+    ]
+  },
+  "val_monitor_n_cases": 12,
+  "val_metrics_history": [
+    {
+      "val_round": 1,
+      "approx_optimizer_step": 1000,
+      "mdice": 0.6827797806399541,
+      "dice_ET": 0.6400042450843094,
+      "dice_TC": 0.6166399752942865,
+      "dice_WT": 0.7916951215412665,
+      "val_loss": null,
+      "val_runtime_s": 51.714,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 2,
+      "approx_optimizer_step": 2000,
+      "mdice": 0.776181263088052,
+      "dice_ET": 0.7187190416120727,
+      "dice_TC": 0.7543261553971563,
+      "dice_WT": 0.8554985922549271,
+      "val_loss": null,
+      "val_runtime_s": 40.699,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 3,
+      "approx_optimizer_step": 3000,
+      "mdice": 0.8066412483010988,
+      "dice_ET": 0.7714735208215854,
+      "dice_TC": 0.8185009700027609,
+      "dice_WT": 0.8299492540789507,
+      "val_loss": null,
+      "val_runtime_s": 39.112,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 4,
+      "approx_optimizer_step": 4000,
+      "mdice": 0.7521540891246751,
+      "dice_ET": 0.7148179892539462,
+      "dice_TC": 0.7329971387601545,
+      "dice_WT": 0.8086471393599238,
+      "val_loss": null,
+      "val_runtime_s": 40.324,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 5,
+      "approx_optimizer_step": 5000,
+      "mdice": 0.784769429675121,
+      "dice_ET": 0.7433915069412249,
+      "dice_TC": 0.767770900807854,
+      "dice_WT": 0.8431458812762843,
+      "val_loss": null,
+      "val_runtime_s": 38.72,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 6,
+      "approx_optimizer_step": 6000,
+      "mdice": 0.8360736961753844,
+      "dice_ET": 0.8022490749908383,
+      "dice_TC": 0.8512010105803235,
+      "dice_WT": 0.8547710029549913,
+      "val_loss": null,
+      "val_runtime_s": 36.555,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 7,
+      "approx_optimizer_step": 7000,
+      "mdice": 0.8152832776648274,
+      "dice_ET": 0.7751349004072012,
+      "dice_TC": 0.8177300399182453,
+      "dice_WT": 0.8529848926690358,
+      "val_loss": null,
+      "val_runtime_s": 38.31,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 8,
+      "approx_optimizer_step": 8000,
+      "mdice": 0.7816691625205426,
+      "dice_ET": 0.7469022735006353,
+      "dice_TC": 0.7772154466313702,
+      "dice_WT": 0.8208897674296222,
+      "val_loss": null,
+      "val_runtime_s": 36.191,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 9,
+      "approx_optimizer_step": 9000,
+      "mdice": 0.8247892223118919,
+      "dice_ET": 0.7941068090782711,
+      "dice_TC": 0.8196079792590499,
+      "dice_WT": 0.8606528785983545,
+      "val_loss": null,
+      "val_runtime_s": 38.9,
+      "peak_vram_gb": 0.6178
+    },
+    {
+      "val_round": 10,
+      "approx_optimizer_step": 10000,
+      "mdice": 0.8330453522390271,
+      "dice_ET": 0.7952544643266876,
+      "dice_TC": 0.8429583575354421,
+      "dice_WT": 0.8609232348549521,
+      "val_loss": null,
+      "val_runtime_s": 36.182,
+      "peak_vram_gb": 0.6178
+    }
+  ],
+  "overfit_dice_ET_TC_WT": [
+    0.7615142591876384,
+    0.8166323851712691,
+    0.9215907924421616
+  ],
+  "profile": [
+    {
+      "patch": 64,
+      "status": "ok",
+      "peak_vram_gb": 0.26046228408813477,
+      "step_median_s": 0.04145347799999399,
+      "step_p90_s": 0.042864570599994066
+    },
+    {
+      "patch": 96,
+      "status": "ok",
+      "peak_vram_gb": 0.6102051734924316,
+      "step_median_s": 0.08141092600000377,
+      "step_p90_s": 0.08180997999999988
+    },
+    {
+      "patch": 128,
+      "status": "ok",
+      "peak_vram_gb": 1.2787423133850098,
+      "step_median_s": 0.1854160500000006,
+      "step_p90_s": 0.18696852229999195
+    }
+  ],
+  "load_s_per_patch": 0.3824241816997528,
+  "inference": [
+    {
+      "case_id": "BraTS2021_00002",
+      "infer_s": 0.96,
+      "mdice": 0.6930051937941256,
+      "dice_ET": 0.6739400486092357,
+      "dice_TC": 0.7983061266306947,
+      "dice_WT": 0.6067694061424469,
+      "restored_shape_ok": true,
+      "labels_native": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "gt_restored_equals_original_seg_from_TAR": true
+    },
+    {
+      "case_id": "BraTS2021_00008",
+      "infer_s": 0.96,
+      "mdice": 0.7782664654401502,
+      "dice_ET": 0.7168,
+      "dice_TC": 0.748829953198128,
+      "dice_WT": 0.8691694431223227,
+      "restored_shape_ok": true,
+      "labels_native": [
+        0,
+        2,
+        4
+      ],
+      "gt_restored_equals_original_seg_from_TAR": true
+    }
+  ],
+  "proposal": {
+    "STATUS": "PROPOSAL (t\u1eeb pilot 10k) - ch\u1ec9 \u0111\u1ed5i t\u00ean th\u00e0nh training_budget.json sau khi review v\u1edbi gi\u1ea3ng vi\u00ean v\u00e0 \u0111\u1ed1i chi\u1ebfu schema TN1/TN2",
+    "pilot_stage": "official_10k",
+    "patch": 96,
+    "base_filters": 16,
+    "max_steps": 40000,
+    "val_every": 1000,
+    "grad_accum": 1,
+    "amp": true,
+    "pilot_step_time_median_s_measured": 0.1491689682006836,
+    "pilot_train_plus_val_runtime_10k_s_measured": 2033.1296334266663,
+    "pilot_train_only_runtime_10k_s_est": 1636.4226334266664,
+    "pilot_val_total_runtime_s_measured": 396.707,
+    "pilot_val_round_median_s_measured": 38.81,
+    "pilot_val_n_cases": 12,
+    "pilot_peak_vram_gb_measured": 0.6177735328674316,
+    "load_s_per_patch_measured": 0.3824241816997528,
+    "infer_s_per_case_measured": 0.96,
+    "gpu": "Tesla T4",
+    "vram_gb": 14.56
+  },
+  "note": "pilot h\u1ed9i t\u1ee5 10.000 b\u01b0\u1edbc (patch 96); ch\u01b0a ph\u1ea3i k\u1ebft qu\u1ea3 nghi\u00ean c\u1ee9u ch\u00ednh th\u1ee9c"
+}

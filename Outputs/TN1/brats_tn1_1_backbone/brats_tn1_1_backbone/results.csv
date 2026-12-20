@@ -1,0 +1,7 @@
+exp_id,backbone,context,refiner,fusion,guidance,seed,run,split,n_patients,mdice,mhd95,dice_ET,dice_TC,dice_WT,n_params,step_time_median_s,peak_vram_gb,runtime_s,status,reused,reason
+TN1_1,B1,C0,R0,F0,M8,11,TN1_1_B1_C0_R0_F0_M8_s11,val,125.0,0.8830188465635106,9.362765050595652,0.8559626420936391,0.8894280633601502,0.9036658342367424,7171412.0,0.1511785984039306,0.5979371070861816,9249.83317899704,completed,False,
+TN1_1,B2,C0,R0,F0,M8,11,TN1_1_B2_C0_R0_F0_M8_s11,,,,,,,,,,,,NOT_RUN,,"MONAI import failed (ModuleNotFoundError(""No module named 'monai'"")). Install a MONAI version compatible with the Kaggle PyTorch."
+TN1_1,B3,C0,R0,F0,M8,11,TN1_1_B3_C0_R0_F0_M8_s11,,,,,,,,,,,,NOT_RUN,,"MONAI import failed (ModuleNotFoundError(""No module named 'monai'"")). Install a MONAI version compatible with the Kaggle PyTorch."
+TN1_1,B4,C0,R0,F0,M8,11,TN1_1_B4_C0_R0_F0_M8_s11,,,,,,,,,,,,NOT_RUN,,B4: external_repo_required (MIC-DKFZ/MedNeXt); NOT implemented here
+TN1_1,B5,C0,R0,F0,M8,11,TN1_1_B5_C0_R0_F0_M8_s11,,,,,,,,,,,,NOT_RUN,,B5: external_pipeline (own preprocessing/training); NOT implemented here
+TN1_1,B6,C0,R0,F0,M8,11,TN1_1_B6_C0_R0_F0_M8_s11,,,,,,,,,,,,NOT_RUN,,B6: external_pipeline (own preprocessing/training); NOT implemented here

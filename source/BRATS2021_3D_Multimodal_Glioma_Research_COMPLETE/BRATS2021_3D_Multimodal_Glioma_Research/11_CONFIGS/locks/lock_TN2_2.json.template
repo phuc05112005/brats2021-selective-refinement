@@ -1,0 +1,1 @@
+{"_comment": "= lock_TN2_1 + guidance M0..M8 (M6 = T2+FLAIR) + run_tag của run cần phân tích ở TN2.3/TN2.4 (tên thư mục runs/<run_tag>).", "backbone": "B1", "context": "C2", "context_kwargs": {"k": 7}, "refiner": "R3", "refiner_kwargs": {"band_mm": 4.0}, "fusion": "F3", "guidance": "M8", "run_tag": "TN2_2_B1_C2_R3_F3_M8_s11_ck..."}

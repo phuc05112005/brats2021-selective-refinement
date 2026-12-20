@@ -1,0 +1,1 @@
+{"_comment": "= lock_TN1_2 + refiner R0..R6 (tên trường khớp ExperimentConfig). R1: boundary_lambda; R3/R5: band_mm; R4: topk_frac; R5: combine.", "backbone": "B1", "context": "C2", "context_kwargs": {"k": 7}, "refiner": "R3", "refiner_kwargs": {"band_mm": 4.0}}

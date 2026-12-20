@@ -1,0 +1,1 @@
+﻿protocol(train_modality_ablation|inference_stress),condition,severity,run_id,n_patients,mdice_mean,dice_ET,dice_TC,dice_WT,hd95_mean,delta_vs_clean_mdice

@@ -1,0 +1,21 @@
+# TEMPLATE — không có giá trị thật. File khóa thật (final_model.json) được tạo bằng brats_core.lock.create_lock
+# (ô "create_lock" trong notebook BRATS_TN3_1_Benchmark) SAU KHI giảng viên duyệt và TRƯỚC KHI mở Test.
+locked: false
+locked_at_utc: null
+name: Ours
+config:                       # điền từ lock_TN2_2.json
+  backbone: null              # B1..B6
+  context: null               # C0..C5 (+ context_kwargs)
+  refiner: null               # R0..R6 (+ refiner_kwargs)
+  fusion: null                # F0..F5
+  guidance: null              # M0..M8 (M6 = T2 + FLAIR)
+  uncertainty: null           # U0..U6 (U6 chỉ là oracle, không được chọn làm phương pháp)
+  selective_refinement: null  # chính sách + ngân sách cube 32^3, halo 8
+checkpoints: {}               # {"seed11": {"path": ..., "sha256": ...}, ...}
+loss: "CE + Dice(ET,TC,WT) [+ lambda*boundary nếu R1]"
+inference: {patch: null, overlap: 0.5, blending: gaussian}
+tta: null
+postprocess: null
+metrics: [mdice, nsd1_ET(ET-present), hd95, ...]
+validation_selection_evidence: "selection_TN*.json + biên bản duyệt (ngày, người duyệt)"
+primary_endpoints_locked_before_test: [mDSC, "NSD ET 1mm trên bệnh nhân có nhãn ET"]

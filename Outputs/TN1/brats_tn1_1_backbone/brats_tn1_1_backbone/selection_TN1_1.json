@@ -1,0 +1,45 @@
+{
+  "rule": "max mean val mDSC; tie<=0.002 -> lower mHD95 -> lower VRAM",
+  "ranked": [
+    {
+      "config_id": "TN1_1_B1_C0_R0_F0_M8",
+      "backbone": "B1",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8830188465635106,
+      "mhd95": 9.362765050595652,
+      "peak_vram_gb": 0.5979371070861816,
+      "n_seeds": 1
+    }
+  ],
+  "top": [
+    {
+      "config_id": "TN1_1_B1_C0_R0_F0_M8",
+      "backbone": "B1",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8830188465635106,
+      "mhd95": 9.362765050595652,
+      "peak_vram_gb": 0.5979371070861816,
+      "n_seeds": 1
+    }
+  ],
+  "chosen": {
+    "config_id": "TN1_1_B1_C0_R0_F0_M8",
+    "backbone": "B1",
+    "context": "C0",
+    "refiner": "R0",
+    "fusion": "F0",
+    "guidance": "M8",
+    "mdice": 0.8830188465635106,
+    "mhd95": 9.362765050595652,
+    "peak_vram_gb": 0.5979371070861816,
+    "n_seeds": 1
+  },
+  "control": null,
+  "confirmed_by_human": false
+}

@@ -1,0 +1,22 @@
+TEST RESULTS (synthetic data, CPU; NOT research results)
+Generated: 2026-12-19  (sandbox date of build)
+Environment: 3.12.3 torch 2.16.0+cu132 numpy 2.5.4 pandas 3.0.6 scipy 1.18.1 sklearn 1.9.1 nibabel 5.5.0; no GPU; MONAI not importable with this PyTorch (B2/B3 wrappers therefore NOT exercised).
+Command: python -m pytest 12_TESTS -q
+Result : 117 passed in 64.07s (0:01:04)
+
+Tests per file:
+  test_labels_splits.py          9   label mapping, regions, split recipe, SHA256 verification, leakage guard
+  test_spatial.py               14   round-trip crop/orientation for 9 axis codes + oblique affine, z-score, bad inputs
+  test_data_metrics.py          13   patch sampling (tumour-centred 50%), retention, dataset leakage guard, Dice/HD95/NSD/lesion/ET-empty, calibration, error detection
+  test_models_modules.py        32   UNet3D, contexts C0-C4 (C5 honest-unavailable), fusion F0-F5, refiner/gates, guidance M0-M8, losses, uncertainty, selective refinement, sliding window, TTA
+  test_io_robust_xai.py         19   TAR index/audit/content hash, stress tests, IG/Grad-CAM/occlusion, profiling, external manifest
+  test_runner_lock_analysis.py  20   runner (NOT_RUN/resume/column alignment), selection, lock, analysis, selective_predict policies/guards, run reload
+  test_stats_smoke.py           10   Holm/bootstrap/Wilcoxon/paired patient-level stats, ranking rule, end-to-end CPU training smoke (R0,R1,R3,R5), test-lock refusal
+
+Full pytest output (tail):
+0.01s call     12_TESTS/test_stats_smoke.py::test_compare_models_patient_unit_seed_averaging
+0.01s call     12_TESTS/test_models_modules.py::test_uncertainty_maps_and_guards
+0.01s setup    12_TESTS/test_data_metrics.py::test_patch_dataset_guard_and_determinism
+
+(270 durations < 0.005s hidden.  Use -vv to show these durations.)
+117 passed in 64.07s (0:01:04)

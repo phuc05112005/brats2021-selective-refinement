@@ -1,0 +1,1 @@
+date,database,query_id,query_string_as_run,records_found,records_after_dedup,excluded_count,exclusion_reasons,searched_by

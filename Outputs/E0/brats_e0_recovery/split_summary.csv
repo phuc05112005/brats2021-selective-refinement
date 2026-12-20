@@ -1,0 +1,4 @@
+split,patients,et_empty,median_et,median_wt
+test,126,3,15938.0,87801.0
+train,1000,26,17187.0,89296.5
+val,125,4,19875.0,91128.0

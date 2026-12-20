@@ -1,0 +1,14 @@
+{
+  "STATUS": "PROPOSAL - \u0111\u1ed5i t\u00ean th\u00e0nh training_budget.json sau khi \u0111\u00e3 review v\u1edbi gi\u1ea3ng vi\u00ean",
+  "patch": 128,
+  "base_filters": 16,
+  "max_steps": 40000,
+  "val_every": 1000,
+  "grad_accum": 1,
+  "amp": true,
+  "step_time_median_s_measured": 0.18258376199999304,
+  "load_s_per_patch_measured": 0.21775434017181397,
+  "val_infer_s_per_case_measured": 1.0,
+  "gpu": "Tesla T4",
+  "vram_gb": 14.56
+}

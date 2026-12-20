@@ -1,0 +1,90 @@
+{
+  "model": "3D U-Net (own PyTorch)",
+  "params_M": 7.171412,
+  "pilot": {
+    "optimizer_steps": 1500,
+    "micro_batches": 1500,
+    "runtime_s": 305.61477613449097,
+    "step_time_median_s": 0.16261684894561768,
+    "peak_vram_gb": 0.6177735328674316,
+    "best_val": 0.5370914780153945
+  },
+  "overfit_dice_ET_TC_WT": [
+    0.7615142591876384,
+    0.8166323851712691,
+    0.9215907924421616
+  ],
+  "profile": [
+    {
+      "patch": 64,
+      "status": "ok",
+      "peak_vram_gb": 0.26046228408813477,
+      "step_median_s": 0.0414637940000091,
+      "step_p90_s": 0.046269773799991754
+    },
+    {
+      "patch": 96,
+      "status": "ok",
+      "peak_vram_gb": 0.6102051734924316,
+      "step_median_s": 0.08097414250001123,
+      "step_p90_s": 0.08150439110000321
+    },
+    {
+      "patch": 128,
+      "status": "ok",
+      "peak_vram_gb": 1.2787423133850098,
+      "step_median_s": 0.18258376199999304,
+      "step_p90_s": 0.18387140149998799
+    }
+  ],
+  "load_s_per_patch": 0.21775434017181397,
+  "inference": [
+    {
+      "case_id": "BraTS2021_00002",
+      "infer_s": 1.0,
+      "mdice": 0.6288948249340811,
+      "dice_ET": 0.6646627643305384,
+      "dice_TC": 0.6366262659804084,
+      "dice_WT": 0.5853954444912965,
+      "restored_shape_ok": true,
+      "labels_native": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "gt_restored_equals_original_seg_from_TAR": null
+    },
+    {
+      "case_id": "BraTS2021_00008",
+      "infer_s": 1.0,
+      "mdice": 0.34664137706817577,
+      "dice_ET": 0.14674361088211046,
+      "dice_TC": 0.07284427284427285,
+      "dice_WT": 0.8203362474781439,
+      "restored_shape_ok": true,
+      "labels_native": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "gt_restored_equals_original_seg_from_TAR": null
+    }
+  ],
+  "proposal": {
+    "STATUS": "PROPOSAL - \u0111\u1ed5i t\u00ean th\u00e0nh training_budget.json sau khi \u0111\u00e3 review v\u1edbi gi\u1ea3ng vi\u00ean",
+    "patch": 128,
+    "base_filters": 16,
+    "max_steps": 40000,
+    "val_every": 1000,
+    "grad_accum": 1,
+    "amp": true,
+    "step_time_median_s_measured": 0.18258376199999304,
+    "load_s_per_patch_measured": 0.21775434017181397,
+    "val_infer_s_per_case_measured": 1.0,
+    "gpu": "Tesla T4",
+    "vram_gb": 14.56
+  },
+  "note": "pilot k\u1ef9 thu\u1eadt; kh\u00f4ng ph\u1ea3i k\u1ebft qu\u1ea3 nghi\u00ean c\u1ee9u"
+}

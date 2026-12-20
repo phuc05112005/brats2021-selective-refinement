@@ -1,0 +1,3 @@
+{"_comment": "Mẫu. KHÔNG dùng số này: lấy từ training_budget_PROPOSAL.json của notebook E2 (đã đo trên GPU của bạn) rồi review với giảng viên.",
+ "patch": 96, "base_filters": 16, "max_steps": 40000, "screen_steps": 40000, "val_every": 1000, "grad_accum": 1, "amp": true,
+ "step_time_median_s_measured": null}

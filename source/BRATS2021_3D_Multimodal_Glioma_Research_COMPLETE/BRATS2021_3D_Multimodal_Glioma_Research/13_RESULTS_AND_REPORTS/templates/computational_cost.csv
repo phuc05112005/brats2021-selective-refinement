@@ -1,0 +1,1 @@
+﻿model,params_M,flops_G_per_patch,patch,n_patches_per_case,peak_vram_gb_train,peak_vram_gb_infer,gpu_hours_train,sec_per_case_median,sec_per_case_q25,sec_per_case_q75,gpu_name

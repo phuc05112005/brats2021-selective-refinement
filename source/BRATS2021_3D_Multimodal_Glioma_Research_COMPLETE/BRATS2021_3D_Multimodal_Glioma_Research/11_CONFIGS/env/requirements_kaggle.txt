@@ -1,0 +1,7 @@
+# Môi trường Kaggle thường đã có: numpy pandas scipy scikit-learn matplotlib nibabel torch
+# Package cần kiểm tra/cài thêm khi dùng (không hardcode phiên bản Kaggle; notebook in phiên bản thực tế vào env.json):
+monai            # B2 DynUNet, B3 SegResNet (nếu import lỗi với PyTorch của Kaggle -> notebook ghi NOT_RUN, hãy thử phiên bản MONAI tương thích)
+nibabel          # đọc NIfTI
+psutil           # (tùy chọn) báo cáo RAM
+# mamba_ssm      # C5/SegMamba: cần CUDA kernels; chỉ cài nếu build được trên phiên Kaggle
+# nnunetv2       # B5/B6: pipeline ngoài, chạy riêng với splits từ splits.to_nnunet_splits()

@@ -1,0 +1,1 @@
+﻿run_id,model,seed,case_id,split,mdice,dice_ET,dice_TC,dice_WT,hd95_ET,hd95_TC,hd95_WT,assd_ET,assd_TC,assd_WT,nsd1_ET,nsd1_TC,nsd1_WT,nsd2_ET,nsd2_TC,nsd2_WT,lesion_sens_ET,lesion_sens_TC,lesion_sens_WT,lesion_prec_ET,lesion_prec_TC,lesion_prec_WT,fp_ml_ET,fp_ml_TC,fp_ml_WT,vol_err_ml_ET,vol_err_ml_TC,vol_err_ml_WT,empty_gt_ET,penalized_ET,nll,brier,ece,infer_s

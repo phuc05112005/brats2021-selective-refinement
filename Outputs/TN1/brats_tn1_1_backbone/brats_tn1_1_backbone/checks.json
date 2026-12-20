@@ -1,0 +1,48 @@
+{
+  "notebook": "BRATS_TN1_1_Backbone_Search",
+  "verdict": "PASS",
+  "rows": [
+    {
+      "Check name": "python/torch import",
+      "Expected": "ok",
+      "Actual": "py 3.13.16 torch 2.11.0+cu130",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "GPU available",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "split.csv kh\u1edbp SHA256 kh\u00f3a",
+      "Expected": "7c90939dc149\u2026",
+      "Actual": "ok",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "training_budget.json h\u1ee3p l\u1ec7",
+      "Expected": "c\u00f3 patch",
+      "Actual": "96",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "m\u1ecdi c\u1ea5u h\u00ecnh \u0111\u00e3 c\u00f3 k\u1ebft qu\u1ea3 ho\u1eb7c NOT_RUN c\u00f3 l\u00fd do",
+      "Expected": "6 c\u1ea5u h\u00ecnh",
+      "Actual": "1 completed, 5 NOT_RUN, 0 failed",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "NOT_RUN \u0111\u1ec1u c\u00f3 l\u00fd do (kh\u00f4ng b\u1ecba s\u1ed1)",
+      "Expected": "reason \u0111\u1ee7",
+      "Actual": "5",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    }
+  ]
+}

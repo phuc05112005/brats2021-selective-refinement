@@ -1,0 +1,1 @@
+{"_comment": "= lock_TN1_3 + fusion F0..F5.", "backbone": "B1", "context": "C2", "context_kwargs": {"k": 7}, "refiner": "R3", "refiner_kwargs": {"band_mm": 4.0}, "fusion": "F3"}

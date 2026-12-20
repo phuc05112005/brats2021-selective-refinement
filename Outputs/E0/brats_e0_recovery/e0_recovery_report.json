@@ -1,0 +1,22 @@
+{
+  "locked_sha256": "7c90939dc1495685ed8d84dc35f6cbfb75205fabcce8465750b28dfc98d9b75e",
+  "branch": "C: \u0111\u1ecdc l\u1ea1i to\u00e0n b\u1ed9 nh\u00e3n SEG t\u1eeb TAR r\u1ed3i t\u00e1i t\u1ea1o split",
+  "notes": [],
+  "sklearn": "1.6.1",
+  "pandas": "2.3.3",
+  "non_matching_tar_members": [
+    "./.DS_Store"
+  ],
+  "index_check": {
+    "patients": 1251,
+    "complete": 1251,
+    "files": 6255,
+    "expected_patients": 1251,
+    "pass": true
+  },
+  "label_audit_seconds": 389.7,
+  "rebuilt_sha256": "7c90939dc1495685ed8d84dc35f6cbfb75205fabcce8465750b28dfc98d9b75e",
+  "split_vs_index_same_ids": true,
+  "content_hash_measured_s_per_case": 0.8981988430023193,
+  "content_hash_scope": "5 b\u1ec7nh nh\u00e2n x 5 th\u00e0nh ph\u1ea7n (voxel sau gi\u1ea3i n\u00e9n)"
+}

@@ -1,0 +1,11 @@
+# Checklist tái lập (điền khi hoàn thành từng mục)
+- [ ] `split.csv` SHA256 = `7c90939d…b75e`, đã commit.
+- [ ] `data_manifest.csv`, `brats2021_tar_index.csv` đã commit; nguồn dữ liệu + phiên bản dataset được ghi.
+- [ ] Mã nguồn có commit hash; `brats-core-src` có số version.
+- [ ] Mỗi run có `run_record.json` (seed, config, split hash, manifest hash, phiên bản PyTorch/CUDA/MONAI, GPU, optimizer, lr, steps, checkpoint, VRAM, runtime).
+- [ ] Checkpoint có SHA256 trong `artifact_manifest.csv`.
+- [ ] `final_model.json` khóa **trước** khi mở Test; ngày/giờ khóa < ngày/giờ chạy Test.
+- [ ] Mọi bảng paper truy được tới CSV theo bệnh nhân (`patient_level_results.csv`).
+- [ ] Phân biệt rõ nguồn: *tự chạy* / *pipeline ngoài* / *số liệu bài báo (không cùng điều kiện)*.
+- [ ] Hạn chế được nêu: giới hạn GPU, seed, external dataset, không kết luận lâm sàng.
+- [ ] Tổng quan tài liệu 15–25 bài hoàn tất trước khi chốt novelty; 36 DOI của thiết kế đã xác minh.

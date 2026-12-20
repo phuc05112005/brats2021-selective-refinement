@@ -1,0 +1,7 @@
+{
+  "derived_from": "TRAIN only",
+  "n_train": 1000,
+  "et_q1": 8390.0,
+  "wt_q1": 48642.25,
+  "tc_q1": 12245.5
+}

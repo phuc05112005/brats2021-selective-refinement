@@ -1,0 +1,21 @@
+{
+  "STATUS": "CONFIRMED - từ E2 pilot 10.000 bước (PASS 19/19)",
+  "pilot_stage": "official_10k",
+  "patch": 96,
+  "base_filters": 16,
+  "max_steps": 40000,
+  "val_every": 1000,
+  "grad_accum": 1,
+  "amp": true,
+  "step_time_median_s_measured": 0.1491689682006836,
+  "pilot_train_plus_val_runtime_10k_s_measured": 2033.1296334266663,
+  "pilot_train_only_runtime_10k_s_est": 1636.4226334266664,
+  "pilot_val_total_runtime_s_measured": 396.707,
+  "pilot_val_round_median_s_measured": 38.81,
+  "pilot_val_n_cases": 12,
+  "pilot_peak_vram_gb_measured": 0.6177735328674316,
+  "load_s_per_patch_measured": 0.3824241816997528,
+  "infer_s_per_case_measured": 0.96,
+  "gpu": "Tesla T4",
+  "vram_gb": 14.56
+}

@@ -1,0 +1,3 @@
+# Large research artifacts
+Outputs/**/*.zip
+Outputs/**/*.pth

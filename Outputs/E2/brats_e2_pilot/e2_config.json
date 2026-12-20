@@ -1,0 +1,74 @@
+{
+  "seed": 2027,
+  "patch_main": 96,
+  "patch_sweep": [
+    64,
+    96,
+    128
+  ],
+  "base_filters": 16,
+  "amp": true,
+  "lr_main": 0.0002,
+  "weight_decay": 1e-05,
+  "overfit": {
+    "steps": 300,
+    "lr": 0.001,
+    "ids": [
+      "BraTS2021_00149",
+      "BraTS2021_00152",
+      "BraTS2021_00159",
+      "BraTS2021_00228",
+      "BraTS2021_00318",
+      "BraTS2021_00347",
+      "BraTS2021_00407",
+      "BraTS2021_00656"
+    ],
+    "p_tumor": 1.0
+  },
+  "pilot": {
+    "steps": 1500,
+    "val_every": 500,
+    "ids": [
+      "BraTS2021_00149",
+      "BraTS2021_00152",
+      "BraTS2021_00159",
+      "BraTS2021_00228",
+      "BraTS2021_00318",
+      "BraTS2021_00347",
+      "BraTS2021_00407",
+      "BraTS2021_00656",
+      "BraTS2021_00715",
+      "BraTS2021_00753",
+      "BraTS2021_00764",
+      "BraTS2021_00793",
+      "BraTS2021_00796",
+      "BraTS2021_00804",
+      "BraTS2021_01029",
+      "BraTS2021_01042",
+      "BraTS2021_01058",
+      "BraTS2021_01094",
+      "BraTS2021_01210",
+      "BraTS2021_01216",
+      "BraTS2021_01273",
+      "BraTS2021_01300",
+      "BraTS2021_01320",
+      "BraTS2021_01354",
+      "BraTS2021_01357",
+      "BraTS2021_01387",
+      "BraTS2021_01390",
+      "BraTS2021_01446",
+      "BraTS2021_01458",
+      "BraTS2021_01470",
+      "BraTS2021_01569",
+      "BraTS2021_01613"
+    ],
+    "val_monitor_ids": [
+      "BraTS2021_00002",
+      "BraTS2021_00008",
+      "BraTS2021_00017",
+      "BraTS2021_00031"
+    ]
+  },
+  "split_sha256": "7c90939dc1495685ed8d84dc35f6cbfb75205fabcce8465750b28dfc98d9b75e",
+  "split_used_for_training": "train only"
+}
