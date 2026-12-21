@@ -181,29 +181,100 @@ BACKBONES = {
     "B1": {"name": "3D U-Net (own PyTorch)", "status": "implemented", "divisor": 16},
     "B2": {"name": "DynUNet (MONAI)", "status": "monai_wrapper", "divisor": 16},
     "B3": {"name": "SegResNet (MONAI)", "status": "monai_wrapper", "divisor": 8},
-    "B4": {"name": "MedNeXt-S", "status": "external_repo_required (MIC-DKFZ/MedNeXt); NOT implemented here", "divisor": 16},
+    "B4": {"name": "MedNeXt-S", "status": "external_repo_wrapper (MIC-DKFZ/MedNeXt)", "divisor": 16},
     "B5": {"name": "nnU-Net v2 3d_fullres", "status": "external_pipeline (own preprocessing/training); NOT implemented here", "divisor": None},
     "B6": {"name": "nnU-Net v2 ResEnc M", "status": "external_pipeline (own preprocessing/training); NOT implemented here", "divisor": None},
 }
 
 
-def build_backbone(bid, in_ch=4, n_classes=4, context=None, **kw):
+def bottleneck_channels(bid, base=16, depth=4):
+    """So kenh bottleneck thuc te cua tung backbone (dung khi dung context o TN1.2)."""
     bid = bid.upper()
     if bid == "B1":
-        return UNet3D(in_ch, n_classes, base=kw.get("base", 16), depth=kw.get("depth", 4), dropout=kw.get("dropout", 0.0), context=context)
-    if context is not None and not isinstance(context, (nn.Identity,)):
-        raise ComponentUnavailable(f"context injection is only implemented for B1 (got {bid}); implement bottleneck hooks for {bid} before TN1.2 on it")
+        return base * (2 ** depth)       # base=16, depth=4 -> 256
+    if bid == "B3":
+        return base * (2 ** 3)           # SegResNet mac dinh blocks_down=(1,2,2,4) -> 8 * init_filters = 128
+    if bid == "B2":
+        return 320                       # MONAI DynUNet mac dinh 5 stage: (32, 64, 128, 256, 320)
+    if bid == "B4":
+        return 512                       # MedNeXt-S mac dinh n_channels=32, 4 lan downsample -> 512 (kiem lai bang smoke test)
+    raise ValueError(f"Chua ro bottleneck_channels cho {bid}")
+
+
+def _attach_segresnet_context(net, context):
+    """Gan context tai bottleneck (output cua down_layers[-1]) ma van giu nguyen state_dict goc cua SegResNet."""
+    if context is None or isinstance(context, nn.Identity):
+        return net
+    if not hasattr(net, "down_layers") or len(net.down_layers) < 1:
+        raise ComponentUnavailable("MONAI SegResNet khong co thuoc tinh down_layers de gan context hook")
+    net.context = context
+
+    def _ctx_hook(_module, _inp, out):
+        return net.context(out)
+
+    net._context_hook_handle = net.down_layers[-1].register_forward_hook(_ctx_hook)
+    return net
+
+
+def _import_create_mednext_v1():
+    last_err = None
+    for mod_path in (
+        "nnunet_mednext",
+        "nnunet_mednext.network_architecture.mednextv1.create_mednext_v1",
+    ):
+        try:
+            mod = __import__(mod_path, fromlist=["create_mednext_v1"])
+            if hasattr(mod, "create_mednext_v1"):
+                return mod.create_mednext_v1
+        except Exception as e:
+            last_err = e
+    raise ComponentUnavailable(
+        f"Khong import duoc create_mednext_v1 tu MIC-DKFZ/MedNeXt ({last_err!r}). "
+        "Cai bang: pip install -q --no-deps git+https://github.com/MIC-DKFZ/MedNeXt.git"
+    )
+
+
+def build_backbone(bid, in_ch=4, n_classes=4, context=None, **kw):
+    bid = bid.upper()
+    has_ctx = context is not None and not isinstance(context, nn.Identity)
+
+    if bid == "B1":
+        return UNet3D(in_ch, n_classes, base=kw.get("base", 16), depth=kw.get("depth", 4),
+                      dropout=kw.get("dropout", 0.0), context=context)
+
     if bid in ("B2", "B3"):
+        if bid == "B2" and has_ctx:
+            raise ComponentUnavailable("context injection is only implemented for B1 and B3 (got B2)")
         try:
             from monai.networks.nets import DynUNet, SegResNet
         except Exception as e:
             raise ComponentUnavailable(f"MONAI import failed ({e!r}). Install a MONAI version compatible with the Kaggle PyTorch.")
         if bid == "B2":
             strides = [[1, 1, 1]] + [[2, 2, 2]] * 4
-            return DynUNet(spatial_dims=3, in_channels=in_ch, out_channels=n_classes, kernel_size=[[3, 3, 3]] * 5, strides=strides,
-                           upsample_kernel_size=strides[1:], norm_name="instance", deep_supervision=False, res_block=True)
-        return SegResNet(spatial_dims=3, init_filters=kw.get("init_filters", 16), in_channels=in_ch, out_channels=n_classes,
-                         dropout_prob=kw.get("dropout", 0.0), norm="instance")
+            return DynUNet(spatial_dims=3, in_channels=in_ch, out_channels=n_classes,
+                           kernel_size=[[3, 3, 3]] * 5, strides=strides,
+                           upsample_kernel_size=strides[1:], norm_name="instance",
+                           deep_supervision=False, res_block=True)
+        init_f = kw.get("init_filters", kw.get("base", 16))
+        net = SegResNet(spatial_dims=3, init_filters=init_f, in_channels=in_ch,
+                        out_channels=n_classes, dropout_prob=kw.get("dropout", 0.0), norm="instance")
+        return _attach_segresnet_context(net, context)
+
+    if bid == "B4":
+        if has_ctx:
+            raise ComponentUnavailable("context injection is only implemented for B1 and B3 (got B4); implement bottleneck hook for B4 before TN1.2 on it")
+        create_mednext_v1 = _import_create_mednext_v1()
+        try:
+            return create_mednext_v1(
+                num_input_channels=in_ch,
+                num_classes=n_classes,
+                model_id=kw.get("model_id", "S"),
+                kernel_size=kw.get("kernel_size", 3),
+                deep_supervision=False,
+            )
+        except Exception as e:
+            raise ComponentUnavailable(f"B4 MedNeXt-S build failed: {e!r}")
+
     raise ComponentUnavailable(f"{bid}: {BACKBONES.get(bid, {}).get('status', 'unknown backbone')}")
 
 

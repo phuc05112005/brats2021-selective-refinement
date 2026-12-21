@@ -8,7 +8,7 @@ import pandas as pd
 import torch
 from .constants import SPLIT_SHA256, LR, WEIGHT_DECAY, MAX_STEPS, SW_OVERLAP
 from .splits import verify_split_file, ids_of, assert_ids_in_split
-from .components import build_backbone, build_context, ModalityFusion, n_params, BACKBONES, param_matched_cnn_context
+from .components import build_backbone, build_context, ModalityFusion, n_params, BACKBONES, param_matched_cnn_context, bottleneck_channels
 from .refinement import RefinedSegmenter
 from .losses import CEDiceLoss, CEDiceBoundaryLoss
 from .data import PatchDataset, load_case
@@ -66,12 +66,17 @@ class ExperimentConfig:
 GATE_OF = {"R0": None, "R1": None, "R2": "none", "R3": "boundary", "R4": "entropy", "R5": "boundary_entropy", "R6": "error_risk"}
 
 
+CONTEXT_SUPPORTED_BACKBONES = {"B1", "B3"}
+
+
 def build_model(cfg):
     ctx_mod = None
     if cfg.context.upper() != "C0":
-        if cfg.backbone.upper() != "B1":
+        if cfg.backbone.upper() not in CONTEXT_SUPPORTED_BACKBONES:
             from .components import ComponentUnavailable
-            raise ComponentUnavailable("context modules are implemented for B1 only")
+            raise ComponentUnavailable(
+                f"context modules are implemented for {sorted(CONTEXT_SUPPORTED_BACKBONES)} only (got {cfg.backbone})"
+            )
         ch = base_bottleneck_channels(cfg)
         ctx_mod = (param_matched_cnn_context(ch, cfg.context_kwargs["target_params"]) if cfg.context.upper() == "CM"      # CM = param-matched CNN control (A7)
                    else build_context(cfg.context, ch, **cfg.context_kwargs))
@@ -84,7 +89,7 @@ def build_model(cfg):
 
 
 def base_bottleneck_channels(cfg, depth=4):
-    return cfg.base_filters * 2 ** depth
+    return bottleneck_channels(cfg.backbone, base=cfg.base_filters, depth=depth)
 
 
 def build_loss(cfg):
@@ -185,4 +190,3 @@ def load_run_model(run_dir, device="cpu", which="checkpoint_best.pth"):
     cfg = config_from_record(rec["config"]); model = build_model(cfg)
     ck = torch.load(run_dir / which, map_location="cpu"); model.load_state_dict(ck["model"])
     return model.to(device).eval(), cfg
-
