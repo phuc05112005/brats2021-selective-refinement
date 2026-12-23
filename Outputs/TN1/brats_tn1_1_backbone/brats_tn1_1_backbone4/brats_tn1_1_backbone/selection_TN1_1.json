@@ -1,0 +1,93 @@
+{
+  "rule": "max mean val mDSC; tie<=0.002 -> lower mHD95 -> lower VRAM",
+  "ranked": [
+    {
+      "config_id": "TN1_1_B4_C0_R0_F0_M8",
+      "backbone": "B4",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8948869689248007,
+      "mhd95": 10.220472472175524,
+      "peak_vram_gb": 3.7728352546691895,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_1_B3_C0_R0_F0_M8",
+      "backbone": "B3",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8898581287301243,
+      "mhd95": 8.382800470771976,
+      "peak_vram_gb": 0.752223014831543,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_1_B1_C0_R0_F0_M8",
+      "backbone": "B1",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8830188465635106,
+      "mhd95": 9.362765050595652,
+      "peak_vram_gb": 0.5979371070861816,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_1_B2_C0_R0_F0_M8",
+      "backbone": "B2",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8816524888434948,
+      "mhd95": 15.45254550672273,
+      "peak_vram_gb": 1.243443489074707,
+      "n_seeds": 1
+    }
+  ],
+  "top": [
+    {
+      "config_id": "TN1_1_B4_C0_R0_F0_M8",
+      "backbone": "B4",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8948869689248007,
+      "mhd95": 10.220472472175524,
+      "peak_vram_gb": 3.7728352546691895,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_1_B3_C0_R0_F0_M8",
+      "backbone": "B3",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8898581287301243,
+      "mhd95": 8.382800470771976,
+      "peak_vram_gb": 0.752223014831543,
+      "n_seeds": 1
+    }
+  ],
+  "chosen": {
+    "config_id": "TN1_1_B4_C0_R0_F0_M8",
+    "backbone": "B4",
+    "context": "C0",
+    "refiner": "R0",
+    "fusion": "F0",
+    "guidance": "M8",
+    "mdice": 0.8948869689248007,
+    "mhd95": 10.220472472175524,
+    "peak_vram_gb": 3.7728352546691895,
+    "n_seeds": 1
+  },
+  "control": null,
+  "confirmed_by_human": false
+}

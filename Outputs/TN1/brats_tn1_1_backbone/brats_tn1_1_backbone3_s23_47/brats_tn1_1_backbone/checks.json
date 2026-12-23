@@ -1,0 +1,69 @@
+{
+  "notebook": "BRATS_TN1_1_Backbone_Search",
+  "verdict": "FAIL",
+  "rows": [
+    {
+      "Check name": "python/torch import",
+      "Expected": "ok",
+      "Actual": "py 3.13.16 torch 2.11.0+cu130",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "monai import",
+      "Expected": "installed",
+      "Actual": "1.6.2",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "GPU available",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "split.csv kh\u1edbp SHA256 kh\u00f3a",
+      "Expected": "7c90939dc149\u2026",
+      "Actual": "ok",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "training_budget.json h\u1ee3p l\u1ec7",
+      "Expected": "c\u00f3 patch",
+      "Actual": "96",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "controlled B1\u2013B4 \u0111\u00e3 completed",
+      "Expected": "4/4",
+      "Actual": "4/4",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "native B5\u2013B6 \u0111\u00e3 completed",
+      "Expected": "2/2",
+      "Actual": "0/2",
+      "PASS/FAIL": "FAIL",
+      "critical": true
+    },
+    {
+      "Check name": "kh\u00f4ng c\u00f3 run failed",
+      "Expected": "0 failed",
+      "Actual": "0 failed",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "NOT_RUN \u0111\u1ec1u c\u00f3 l\u00fd do (kh\u00f4ng b\u1ecba s\u1ed1)",
+      "Expected": "reason \u0111\u1ee7",
+      "Actual": "0",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    }
+  ]
+}

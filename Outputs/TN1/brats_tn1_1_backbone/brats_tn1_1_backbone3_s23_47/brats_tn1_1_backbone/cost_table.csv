@@ -1,0 +1,7 @@
+run,params_M,GFLOPs_per_patch,reason
+TN1_1_B1_C0_R0_F0_M8_s11,7.171412,110.528299008,
+TN1_1_B2_C0_R0_F0_M8_s11,16.666244,404.49245184,
+TN1_1_B3_C0_R0_F0_M8_s11,4.698884,124.910567424,
+TN1_1_B4_C0_R0_F0_M8_s11,5.551077,107.01391872,
+TN1_1_B5_C0_R0_F0_M8_s11,,,B5: external_pipeline (own preprocessing/training); NOT implemented here
+TN1_1_B6_C0_R0_F0_M8_s11,,,B6: external_pipeline (own preprocessing/training); NOT implemented here
