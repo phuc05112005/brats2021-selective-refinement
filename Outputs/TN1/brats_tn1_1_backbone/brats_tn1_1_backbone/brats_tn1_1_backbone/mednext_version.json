@@ -1,0 +1,11 @@
+{
+  "package": "mednextv1",
+  "version": "1.7.0",
+  "direct_url": {
+    "url": "https://github.com/MIC-DKFZ/MedNeXt.git",
+    "vcs_info": {
+      "commit_id": "0b78ed869fbd1cc2fd38754d2f8519f1b72d43ba",
+      "vcs": "git"
+    }
+  }
+}
