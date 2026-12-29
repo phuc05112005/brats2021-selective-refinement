@@ -1,0 +1,88 @@
+{
+  "rule": "max mean val mDSC; tie<=0.002 -> lower mHD95 -> lower VRAM",
+  "ranked": [
+    {
+      "config_id": "TN1_2_B4_C2_R0_F0_M8_ck59de0",
+      "backbone": "B4",
+      "context": "C2",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.9045224430480202,
+      "mhd95": 6.757371412046517,
+      "peak_vram_gb": 3.789039134979248,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_2_B4_C1_R0_F0_M8",
+      "backbone": "B4",
+      "context": "C1",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.894895822290463,
+      "mhd95": 8.379287318683613,
+      "peak_vram_gb": 3.964025020599365,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_2_B4_C0_R0_F0_M8",
+      "backbone": "B4",
+      "context": "C0",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8948869689248007,
+      "mhd95": 10.220472472175524,
+      "peak_vram_gb": 3.7728352546691895,
+      "n_seeds": 1
+    }
+  ],
+  "top": [
+    {
+      "config_id": "TN1_2_B4_C2_R0_F0_M8_ck59de0",
+      "backbone": "B4",
+      "context": "C2",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.9045224430480202,
+      "mhd95": 6.757371412046517,
+      "peak_vram_gb": 3.789039134979248,
+      "n_seeds": 1
+    },
+    {
+      "config_id": "TN1_2_B4_C1_R0_F0_M8",
+      "backbone": "B4",
+      "context": "C1",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.894895822290463,
+      "mhd95": 8.379287318683613,
+      "peak_vram_gb": 3.964025020599365,
+      "n_seeds": 1
+    }
+  ],
+  "chosen": {
+    "config_id": "TN1_2_B4_C2_R0_F0_M8_ck59de0",
+    "backbone": "B4",
+    "context": "C2",
+    "refiner": "R0",
+    "fusion": "F0",
+    "guidance": "M8",
+    "mdice": 0.9045224430480202,
+    "mhd95": 6.757371412046517,
+    "peak_vram_gb": 3.789039134979248,
+    "n_seeds": 1
+  },
+  "control": {
+    "config_id": "TN1_2_B4_C0_R0_F0_M8",
+    "backbone": "B4",
+    "context": "C0",
+    "refiner": "R0",
+    "fusion": "F0",
+    "guidance": "M8"
+  },
+  "confirmed_by_human": false
+}

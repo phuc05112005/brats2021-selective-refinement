@@ -1,0 +1,7 @@
+{
+  "reused_from_run": "TN1_1_B4_C0_R0_F0_M8_s11",
+  "reused_from_path": "/kaggle/input/notebooks/phuc052005/tn1-1-backbone-search/brats_tn1_1_backbone/runs/TN1_1_B4_C0_R0_F0_M8_s11",
+  "checkpoint_best_sha256": "29783ee4347071f197a67d8ca9b7a32a34a63b269cf8d1954940f7d758cdcf72",
+  "orig_mdice": 0.8948869689248007,
+  "orig_mhd95": 10.220472472175524
+}

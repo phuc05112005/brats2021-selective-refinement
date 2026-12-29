@@ -1,0 +1,55 @@
+{
+  "notebook": "BRATS_TN1_2_Context_Search",
+  "verdict": "FAIL",
+  "rows": [
+    {
+      "Check name": "python/torch import",
+      "Expected": "ok",
+      "Actual": "py 3.13.16 torch 2.11.0+cu130",
+      "PASS/FAIL": "PASS",
+      "critical": false
+    },
+    {
+      "Check name": "GPU available",
+      "Expected": "True",
+      "Actual": "True",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "split.csv kh\u1edbp SHA256 kh\u00f3a",
+      "Expected": "7c90939dc149\u2026",
+      "Actual": "ok",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "training_budget.json h\u1ee3p l\u1ec7",
+      "Expected": "c\u00f3 patch",
+      "Actual": "96",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "brats-core-src h\u1ed7 tr\u1ee3 context B4",
+      "Expected": "c\u00f3 B4",
+      "Actual": "['B1', 'B3', 'B4']",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    },
+    {
+      "Check name": "m\u1ecdi c\u1ea5u h\u00ecnh s\u00e0ng l\u1ecdc (seed 11) c\u00f3 k\u1ebft qu\u1ea3 ho\u1eb7c NOT_RUN c\u00f3 l\u00fd do",
+      "Expected": "8 c\u1ea5u h\u00ecnh",
+      "Actual": "3 completed, 1 NOT_RUN, 0 failed",
+      "PASS/FAIL": "FAIL",
+      "critical": true
+    },
+    {
+      "Check name": "NOT_RUN \u0111\u1ec1u c\u00f3 l\u00fd do (kh\u00f4ng b\u1ecba s\u1ed1)",
+      "Expected": "reason \u0111\u1ee7",
+      "Actual": "1",
+      "PASS/FAIL": "PASS",
+      "critical": true
+    }
+  ]
+}
