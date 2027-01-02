@@ -40,7 +40,7 @@
     {
       "Check name": "m\u1ecdi c\u1ea5u h\u00ecnh s\u00e0ng l\u1ecdc (seed 11) c\u00f3 k\u1ebft qu\u1ea3 ho\u1eb7c NOT_RUN c\u00f3 l\u00fd do",
       "Expected": "8 c\u1ea5u h\u00ecnh",
-      "Actual": "3 completed, 1 NOT_RUN, 0 failed",
+      "Actual": "4 completed, 1 NOT_RUN, 0 failed",
       "PASS/FAIL": "FAIL",
       "critical": true
     },

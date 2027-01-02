@@ -26,6 +26,18 @@
       "n_seeds": 1
     },
     {
+      "config_id": "TN1_2_B4_C2_R0_F0_M8_ckbb909",
+      "backbone": "B4",
+      "context": "C2",
+      "refiner": "R0",
+      "fusion": "F0",
+      "guidance": "M8",
+      "mdice": 0.8954220905773268,
+      "mhd95": 8.916128924394693,
+      "peak_vram_gb": 3.790494441986084,
+      "n_seeds": 1
+    },
+    {
       "config_id": "TN1_2_B4_C0_R0_F0_M8",
       "backbone": "B4",
       "context": "C0",
